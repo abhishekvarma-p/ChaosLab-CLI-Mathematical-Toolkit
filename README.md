@@ -11,7 +11,7 @@ Python dependencies are required.
 ## Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/chaoslab-cli.git
+git clone https://github.com/abhishekvarma-p/chaoslab-cli.git
 cd chaoslab-cli
 python -m venv .venv
 source .venv/bin/activate       # Windows: .venv\Scripts\activate
